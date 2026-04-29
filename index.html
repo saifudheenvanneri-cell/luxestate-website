@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxestate Builders &amp; Developers</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { font-family: 'Outfit', sans-serif; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-up { animation: fadeUp 0.7s ease forwards; opacity: 0; }
+    .fade-up:nth-child(1) { animation-delay: 0.1s; }
+    .fade-up:nth-child(2) { animation-delay: 0.2s; }
+    .fade-up:nth-child(3) { animation-delay: 0.3s; }
+    .fade-up:nth-child(4) { animation-delay: 0.4s; }
+    .glow-card { transition: all 0.3s ease; }
+    .glow-card:hover { transform: translateY(-6px); box-shadow: 0 0 30px rgba(11,179,209,0.3); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app" class="w-full h-full overflow-auto bg-gray-950 text-white"><!-- Hero -->
+   <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-600/20 via-blue-700/20 to-purple-800/20"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+    <div class="relative px-6 py-20 md:py-32 text-center max-w-4xl mx-auto">
+     <p class="text-cyan-400 text-sm tracking-widest uppercase mb-4 font-medium">Powered by Saifus Diary</p>
+     <h1 id="el-company" class="text-4xl md:text-6xl font-800 tracking-tight bg-gradient-to-r from-cyan-300 via-blue-300 to-purple-400 bg-clip-text text-transparent mb-6">Luxestate Builders &amp; Developers</h1>
+     <p id="el-tagline" class="text-xl md:text-2xl text-gray-300 mb-4">Find Your Dream Property</p>
+     <p class="text-gray-400 mb-8">Buy · Sell · Build · Invest across Kerala</p><a href="https://wa.me/919946339860" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-semibold text-lg hover:scale-105 transition-transform shadow-lg shadow-cyan-500/25"> <i data-lucide="message-circle" style="width:20px;height:20px"></i> WhatsApp Now </a>
+    </div>
+   </header><!-- Services -->
+   <section class="px-6 py-20 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-700 text-center mb-12 text-white">Our Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+     <div class="glow-card fade-up bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-cyan-500/10 flex items-center justify-center">
+       <i data-lucide="home" style="width:28px;height:28px;color:#22d3ee"></i>
+      </div>
+      <h3 class="font-600 text-lg mb-2">Buy &amp; Sell Properties</h3>
+      <p class="text-gray-400 text-sm">Premium listings across Kerala</p>
+     </div>
+     <div class="glow-card fade-up bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-blue-500/10 flex items-center justify-center">
+       <i data-lucide="hammer" style="width:28px;height:28px;color:#60a5fa"></i>
+      </div>
+      <h3 class="font-600 text-lg mb-2">House Construction</h3>
+      <p class="text-gray-400 text-sm">Quality builds on time &amp; budget</p>
+     </div>
+     <div class="glow-card fade-up bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-purple-500/10 flex items-center justify-center">
+       <i data-lucide="map-pin" style="width:28px;height:28px;color:#a78bfa"></i>
+      </div>
+      <h3 class="font-600 text-lg mb-2">Plot Development</h3>
+      <p class="text-gray-400 text-sm">Prime locations, clear titles</p>
+     </div>
+     <div class="glow-card fade-up bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-pink-500/10 flex items-center justify-center">
+       <i data-lucide="palette" style="width:28px;height:28px;color:#f472b6"></i>
+      </div>
+      <h3 class="font-600 text-lg mb-2">Interior &amp; Renovation</h3>
+      <p class="text-gray-400 text-sm">Transform your living spaces</p>
+     </div>
+    </div>
+   </section><!-- Featured Properties -->
+   <section class="px-6 py-20 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-700 text-center mb-12 text-white">Featured Properties</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+     <div class="glow-card bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+      <div class="h-40 bg-gradient-to-br from-cyan-700/40 to-blue-900/40 flex items-center justify-center">
+       <i data-lucide="building" style="width:48px;height:48px;color:#67e8f9"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="font-600 text-lg">Premium Villa</h3>
+       <p class="text-cyan-400 text-sm mt-1">Kochi</p>
+      </div>
+     </div>
+     <div class="glow-card bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+      <div class="h-40 bg-gradient-to-br from-blue-700/40 to-purple-900/40 flex items-center justify-center">
+       <i data-lucide="home" style="width:48px;height:48px;color:#93c5fd"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="font-600 text-lg">Modern House</h3>
+       <p class="text-blue-400 text-sm mt-1">Malappuram</p>
+      </div>
+     </div>
+     <div class="glow-card bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+      <div class="h-40 bg-gradient-to-br from-purple-700/40 to-pink-900/40 flex items-center justify-center">
+       <i data-lucide="trees" style="width:48px;height:48px;color:#c4b5fd"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="font-600 text-lg">Residential Plot</h3>
+       <p class="text-purple-400 text-sm mt-1">Palakkad</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="border-t border-gray-800 px-6 py-12 text-center">
+    <div class="max-w-4xl mx-auto">
+     <h3 class="text-2xl font-700 bg-gradient-to-r from-cyan-300 to-purple-400 bg-clip-text text-transparent mb-6">Get In Touch</h3>
+     <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-gray-300"><a href="tel:+919946339860" class="flex items-center gap-2 hover:text-cyan-400 transition-colors"><i data-lucide="phone" style="width:18px;height:18px"></i><span id="el-phone">+91 9946339860</span></a> <a href="mailto:saifudheenvanneri@gmail.com" class="flex items-center gap-2 hover:text-cyan-400 transition-colors"><i data-lucide="mail" style="width:18px;height:18px"></i><span id="el-email">saifudheenvanneri@gmail.com</span></a>
+     </div>
+     <p class="text-gray-500 mt-6 text-sm">All Kerala Service · © 2024 Luxestate Builders &amp; Developers</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+  lucide.createIcons();
+
+  const defaultConfig = {
+    company_name: "Luxestate Builders & Developers",
+    tagline: "Find Your Dream Property",
+    phone_number: "+91 9946339860",
+    email: "saifudheenvanneri@gmail.com",
+    background_color: "#030712",
+    surface_color: "#111827",
+    text_color: "#ffffff",
+    primary_action: "#22d3ee",
+    secondary_action: "#a78bfa",
+    font_family: "Outfit",
+    font_size: 16
+  };
+
+  function applyConfig(config) {
+    document.getElementById('el-company').textContent = config.company_name || defaultConfig.company_name;
+    document.getElementById('el-tagline').textContent = config.tagline || defaultConfig.tagline;
+    document.getElementById('el-phone').textContent = config.phone_number || defaultConfig.phone_number;
+    document.getElementById('el-email').textContent = config.email || defaultConfig.email;
+
+    const app = document.getElementById('app');
+    app.style.backgroundColor = config.background_color || defaultConfig.background_color;
+    app.style.fontFamily = `${config.font_family || defaultConfig.font_family}, sans-serif`;
+    app.style.fontSize = `${config.font_size || defaultConfig.font_size}px`;
+  }
+
+  window.elementSdk.init({
+    defaultConfig,
+    onConfigChange: async (config) => { applyConfig(config); },
+    mapToCapabilities: (config) => ({
+      recolorables: [
+        { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+        { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+        { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+        { get: () => config.primary_action || defaultConfig.primary_action, set: (v) => { config.primary_action = v; window.elementSdk.setConfig({ primary_action: v }); } },
+        { get: () => config.secondary_action || defaultConfig.secondary_action, set: (v) => { config.secondary_action = v; window.elementSdk.setConfig({ secondary_action: v }); } }
+      ],
+      borderables: [],
+      fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+      fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+    }),
+    mapToEditPanelValues: (config) => new Map([
+      ["company_name", config.company_name || defaultConfig.company_name],
+      ["tagline", config.tagline || defaultConfig.tagline],
+      ["phone_number", config.phone_number || defaultConfig.phone_number],
+      ["email", config.email || defaultConfig.email]
+    ])
+  });
+</script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f42153023487f39',t:'MTc3NzUwNTMwMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
